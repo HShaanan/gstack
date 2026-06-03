@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "gstack-marketplace",
+  "owner": {
+    "name": "gstack",
+    "url": "https://github.com/garrytan/gstack"
+  },
+  "metadata": {
+    "description": "The gstack skill suite, packaged as an installable Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "gstack",
+      "source": "./gstack-plugin",
+      "description": "Planning, QA, code/design/security review, deploy, and an autonomous quality loop that drives a deliverable to all-green.",
+      "version": "1.0.0"
+    }
+  ]
+}
