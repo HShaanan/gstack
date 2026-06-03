@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "gstack",
+  "displayName": "gstack — build, review, ship",
+  "version": "1.0.0",
+  "description": "The full gstack skill suite as one installable plugin: planning, QA, code/design/security review, deploy, and a flagship autonomous quality loop that drives a deliverable to all-green before it hands back.",
+  "author": {
+    "name": "gstack",
+    "url": "https://github.com/garrytan/gstack"
+  },
+  "homepage": "https://github.com/garrytan/gstack",
+  "repository": "https://github.com/garrytan/gstack",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "code-review",
+    "qa",
+    "design-review",
+    "security",
+    "ship",
+    "quality-loop",
+    "agents"
+  ]
+}
